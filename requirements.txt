@@ -3,3 +3,4 @@ pandas
 fastparquet
 seaborn
 ipykernel
+scikit-learn
